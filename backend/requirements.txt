@@ -1,0 +1,13 @@
+fastapi>=0.111.0
+uvicorn[standard]
+sqlalchemy
+pydantic-settings
+pydantic[email]
+python-dotenv
+python-jose[cryptography]
+bcrypt
+python-multipart
+pypdf
+openai
+httpx
+email-validator

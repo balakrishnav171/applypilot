@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --teal: #1D9E75;
+  --navy: #0F2137;
+}
+
+* { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #ffffff;
+  color: #0F2137;
+}
+
+.glass {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(29,158,117,0.15);
+}
+
+.dark .glass {
+  background: rgba(15,33,55,0.7);
+  border: 1px solid rgba(29,158,117,0.2);
+}
+
+/* Scrollbar styling for dark panels */
+.dark-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.dark-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.05);
+  border-radius: 3px;
+}
+
+.dark-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(29,158,117,0.4);
+  border-radius: 3px;
+}
+
+.dark-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(29,158,117,0.6);
+}
