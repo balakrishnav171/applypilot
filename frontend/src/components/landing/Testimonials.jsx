@@ -1,5 +1,5 @@
 import { useRef } from 'react'
-import { useInView } from 'framer-motion'
+import { motion, useInView } from 'framer-motion'
 import { Star } from 'lucide-react'
 
 const testimonials = [

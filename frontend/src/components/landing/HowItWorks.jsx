@@ -1,5 +1,5 @@
 import { useRef } from 'react'
-import { useInView } from 'framer-motion'
+import { motion, useInView } from 'framer-motion'
 import { Upload, Wand2, Rocket } from 'lucide-react'
 
 const steps = [

@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { motion } from 'framer-motion'
 
 const mockApplications = [
   { company: 'Stripe', role: 'Senior SRE', status: 'Interview', color: 'bg-green-100 text-green-700' },

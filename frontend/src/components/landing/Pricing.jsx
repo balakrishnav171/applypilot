@@ -1,5 +1,5 @@
 import { useState, useRef } from 'react'
-import { useInView } from 'framer-motion'
+import { motion, useInView } from 'framer-motion'
 import { Check, ChevronDown, ChevronUp } from 'lucide-react'
 import { Link } from 'react-router-dom'
 

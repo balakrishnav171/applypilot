@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useInView } from 'framer-motion'
+import { motion, useInView } from 'framer-motion'
 
 const stats = [
   { value: 10, suffix: 'x', label: 'Faster applying' },

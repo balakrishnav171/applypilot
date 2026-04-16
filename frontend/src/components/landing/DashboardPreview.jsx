@@ -1,5 +1,5 @@
 import { useRef } from 'react'
-import { useInView } from 'framer-motion'
+import { motion, useInView } from 'framer-motion'
 
 const statCards = [
   { label: 'Total Applied', value: '142' },

@@ -1,5 +1,5 @@
 import { useRef } from 'react'
-import { useInView } from 'framer-motion'
+import { motion, useInView } from 'framer-motion'
 import { FileText, PenTool, Zap, BarChart2, CheckCircle, Layers } from 'lucide-react'
 
 const features = [
